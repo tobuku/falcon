@@ -1841,5 +1841,34 @@
     "created_at": "2026-06-02",
     "updated_at": "2026-06-02",
     "slug": "kestris-falconry-equipment-ny"
+  },
+  {
+    "id": "ebefff9d-6636-4644-95f0-31ac2ef97b7b",
+    "name": "California Falconry",
+    "type": "service",
+    "category": "bird-abatement",
+    "tagline": "Professional bird abatement using raptors, canines, and technology in Southern California",
+    "state": "CA",
+    "city": "Palm Desert",
+    "address": "47215 Blazing Star Ln",
+    "service_area": "Southern California",
+    "phone": "1-714-261-1778",
+    "email": "wingedsolutions@yahoo.com",
+    "website": "https://www.cafalconry.com/",
+    "price_model": "quote",
+    "plan": "free",
+    "credentials": [
+      "Three generations of professional falconers"
+    ],
+    "offerings": [
+      "Bird abatement using hawks and falcons",
+      "Canine and drone pest bird management",
+      "Educational programs and classroom demonstrations",
+      "Falconry experiences and hunting adventures",
+      "Entertainment and special event services"
+    ],
+    "created_at": "2026-11-02",
+    "updated_at": "2026-11-02",
+    "slug": "california-falconry-ca"
   }
 ]
